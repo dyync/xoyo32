@@ -1023,7 +1023,7 @@ def image_generate(image_model,image_prompt,image_device,image_compute_type):
                 print(f'[image_generate] >> status: "ok" ... starting to generate image .... ')
                 logging.info(f'[image_generate] >> status: "ok" ... starting to generate image .... ')
       
-                response = await requests.post(IMAGE_URL, json={
+                response = requests.post(IMAGE_URL, json={
                     "method": "generate_image",
                     "image_model": image_model,
                     "image_prompt": image_prompt,
